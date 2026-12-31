@@ -1,0 +1,519 @@
+{
+  "meta": "OCG 历史禁卡表时间线，由本机 YGOPRO lflist.conf 抽取生成（权威源，非推测）。注意节奏：2011-2013 为 3/9 月，2014 起为 1/4/7/10 月。",
+  "source": "./ygopro/lflist.conf",
+  "periods": [
+    {
+      "code": "201103",
+      "effective": "2011-03-01",
+      "label": "2011年3月环境（2011.03 禁卡表）",
+      "banlist_file": "lflists/201103.conf",
+      "source_section": "2011.03 OCG",
+      "entries": 122,
+      "next": "201109"
+    },
+    {
+      "code": "201109",
+      "effective": "2011-09-01",
+      "label": "2011年9月环境（2011.09 禁卡表）",
+      "banlist_file": "lflists/201109.conf",
+      "source_section": "2011.9.1",
+      "entries": 135,
+      "next": "201203"
+    },
+    {
+      "code": "201203",
+      "effective": "2012-03-01",
+      "label": "2012年3月环境（2012.03 禁卡表）",
+      "banlist_file": "lflists/201203.conf",
+      "source_section": "2012.3.1",
+      "entries": 140,
+      "next": "201209"
+    },
+    {
+      "code": "201209",
+      "effective": "2012-09-01",
+      "label": "2012年9月环境（2012.09 禁卡表）",
+      "banlist_file": "lflists/201209.conf",
+      "source_section": "2012.9.1",
+      "entries": 145,
+      "next": "201303"
+    },
+    {
+      "code": "201303",
+      "effective": "2013-03-01",
+      "label": "2013年3月环境（2013.03 禁卡表）",
+      "banlist_file": "lflists/201303.conf",
+      "source_section": "2013.3.1",
+      "entries": 143,
+      "next": "201309"
+    },
+    {
+      "code": "201309",
+      "effective": "2013-09-01",
+      "label": "2013年9月环境（2013.09 禁卡表）",
+      "banlist_file": "lflists/201309.conf",
+      "source_section": "2013.9",
+      "entries": 149,
+      "next": "201402"
+    },
+    {
+      "code": "201402",
+      "effective": "2014-02-01",
+      "label": "2014年2月环境（2014.02 禁卡表）",
+      "banlist_file": "lflists/201402.conf",
+      "source_section": "2014.2",
+      "entries": 152,
+      "next": "201404"
+    },
+    {
+      "code": "201404",
+      "effective": "2014-04-01",
+      "label": "2014年4月环境（2014.04 禁卡表）",
+      "banlist_file": "lflists/201404.conf",
+      "source_section": "2014.4",
+      "entries": 150,
+      "next": "201407"
+    },
+    {
+      "code": "201407",
+      "effective": "2014-07-01",
+      "label": "2014年7月环境（2014.07 禁卡表）",
+      "banlist_file": "lflists/201407.conf",
+      "source_section": "2014.7",
+      "entries": 148,
+      "next": "201410"
+    },
+    {
+      "code": "201410",
+      "effective": "2014-10-01",
+      "label": "2014年10月环境（2014.10 禁卡表）",
+      "banlist_file": "lflists/201410.conf",
+      "source_section": "2014.10",
+      "entries": 150,
+      "next": "201501"
+    },
+    {
+      "code": "201501",
+      "effective": "2015-01-01",
+      "label": "2015年1月环境（2015.01 禁卡表）",
+      "banlist_file": "lflists/201501.conf",
+      "source_section": "2015.1",
+      "entries": 149,
+      "next": "201504"
+    },
+    {
+      "code": "201504",
+      "effective": "2015-04-01",
+      "label": "2015年4月环境（2015.04 禁卡表）",
+      "banlist_file": "lflists/201504.conf",
+      "source_section": "2015.4",
+      "entries": 142,
+      "next": "201510"
+    },
+    {
+      "code": "201510",
+      "effective": "2015-10-01",
+      "label": "2015年10月环境（2015.10 禁卡表）",
+      "banlist_file": "lflists/201510.conf",
+      "source_section": "2015.10",
+      "entries": 136,
+      "next": "201601"
+    },
+    {
+      "code": "201601",
+      "effective": "2016-01-01",
+      "label": "2016年1月环境（2016.01 禁卡表）",
+      "banlist_file": "lflists/201601.conf",
+      "source_section": "2016.1",
+      "entries": 139,
+      "next": "201604"
+    },
+    {
+      "code": "201604",
+      "effective": "2016-04-01",
+      "label": "2016年4月环境（2016.04 禁卡表）",
+      "banlist_file": "lflists/201604.conf",
+      "source_section": "2016.4",
+      "entries": 148,
+      "next": "201607"
+    },
+    {
+      "code": "201607",
+      "effective": "2016-07-01",
+      "label": "2016年7月环境（2016.07 禁卡表）",
+      "banlist_file": "lflists/201607.conf",
+      "source_section": "2016.7",
+      "entries": 147,
+      "next": "201610"
+    },
+    {
+      "code": "201610",
+      "effective": "2016-10-01",
+      "label": "2016年10月环境（2016.10 禁卡表）",
+      "banlist_file": "lflists/201610.conf",
+      "source_section": "2016.10",
+      "entries": 146,
+      "next": "201701"
+    },
+    {
+      "code": "201701",
+      "effective": "2017-01-01",
+      "label": "2017年1月环境（2017.01 禁卡表）",
+      "banlist_file": "lflists/201701.conf",
+      "source_section": "2017.1",
+      "entries": 145,
+      "next": "201704"
+    },
+    {
+      "code": "201704",
+      "effective": "2017-04-01",
+      "label": "2017年4月环境（2017.04 禁卡表）",
+      "banlist_file": "lflists/201704.conf",
+      "source_section": "2017.4",
+      "entries": 149,
+      "next": "201707"
+    },
+    {
+      "code": "201707",
+      "effective": "2017-07-01",
+      "label": "2017年7月环境（2017.07 禁卡表）",
+      "banlist_file": "lflists/201707.conf",
+      "source_section": "2017.7",
+      "entries": 147,
+      "next": "201710"
+    },
+    {
+      "code": "201710",
+      "effective": "2017-10-01",
+      "label": "2017年10月环境（2017.10 禁卡表）",
+      "banlist_file": "lflists/201710.conf",
+      "source_section": "2017.10",
+      "entries": 149,
+      "next": "201801"
+    },
+    {
+      "code": "201801",
+      "effective": "2018-01-01",
+      "label": "2018年1月环境（2018.01 禁卡表）",
+      "banlist_file": "lflists/201801.conf",
+      "source_section": "2018.1",
+      "entries": 156,
+      "next": "201804"
+    },
+    {
+      "code": "201804",
+      "effective": "2018-04-01",
+      "label": "2018年4月环境（2018.04 禁卡表）",
+      "banlist_file": "lflists/201804.conf",
+      "source_section": "2018.4",
+      "entries": 157,
+      "next": "201807"
+    },
+    {
+      "code": "201807",
+      "effective": "2018-07-01",
+      "label": "2018年7月环境（2018.07 禁卡表）",
+      "banlist_file": "lflists/201807.conf",
+      "source_section": "2018.7",
+      "entries": 158,
+      "next": "201810"
+    },
+    {
+      "code": "201810",
+      "effective": "2018-10-01",
+      "label": "2018年10月环境（2018.10 禁卡表）",
+      "banlist_file": "lflists/201810.conf",
+      "source_section": "2018.10",
+      "entries": 162,
+      "next": "201901"
+    },
+    {
+      "code": "201901",
+      "effective": "2019-01-01",
+      "label": "2019年1月环境（2019.01 禁卡表）",
+      "banlist_file": "lflists/201901.conf",
+      "source_section": "2019.1",
+      "entries": 168,
+      "next": "201904"
+    },
+    {
+      "code": "201904",
+      "effective": "2019-04-01",
+      "label": "2019年4月环境（2019.04 禁卡表）",
+      "banlist_file": "lflists/201904.conf",
+      "source_section": "2019.4",
+      "entries": 164,
+      "next": "201907"
+    },
+    {
+      "code": "201907",
+      "effective": "2019-07-01",
+      "label": "2019年7月环境（2019.07 禁卡表）",
+      "banlist_file": "lflists/201907.conf",
+      "source_section": "2019.7",
+      "entries": 168,
+      "next": "201910"
+    },
+    {
+      "code": "201910",
+      "effective": "2019-10-01",
+      "label": "2019年10月环境（2019.10 禁卡表）",
+      "banlist_file": "lflists/201910.conf",
+      "source_section": "2019.10",
+      "entries": 165,
+      "next": "202001"
+    },
+    {
+      "code": "202001",
+      "effective": "2020-01-01",
+      "label": "2020年1月环境（2020.01 禁卡表）",
+      "banlist_file": "lflists/202001.conf",
+      "source_section": "2020.1",
+      "entries": 171,
+      "next": "202004"
+    },
+    {
+      "code": "202004",
+      "effective": "2020-04-01",
+      "label": "2020年4月环境（2020.04 禁卡表）",
+      "banlist_file": "lflists/202004.conf",
+      "source_section": "2020.4",
+      "entries": 189,
+      "next": "202007"
+    },
+    {
+      "code": "202007",
+      "effective": "2020-07-01",
+      "label": "2020年7月环境（2020.07 禁卡表）",
+      "banlist_file": "lflists/202007.conf",
+      "source_section": "2020.7",
+      "entries": 187,
+      "next": "202010"
+    },
+    {
+      "code": "202010",
+      "effective": "2020-10-01",
+      "label": "2020年10月环境（2020.10 禁卡表）",
+      "banlist_file": "lflists/202010.conf",
+      "source_section": "2020.10",
+      "entries": 187,
+      "next": "202101"
+    },
+    {
+      "code": "202101",
+      "effective": "2021-01-01",
+      "label": "2021年1月环境（2021.01 禁卡表）",
+      "banlist_file": "lflists/202101.conf",
+      "source_section": "2021.1",
+      "entries": 186,
+      "next": "202104"
+    },
+    {
+      "code": "202104",
+      "effective": "2021-04-01",
+      "label": "2021年4月环境（2021.04 禁卡表）",
+      "banlist_file": "lflists/202104.conf",
+      "source_section": "2021.4",
+      "entries": 182,
+      "next": "202107"
+    },
+    {
+      "code": "202107",
+      "effective": "2021-07-01",
+      "label": "2021年7月环境（2021.07 禁卡表）",
+      "banlist_file": "lflists/202107.conf",
+      "source_section": "2021.7",
+      "entries": 180,
+      "next": "202110"
+    },
+    {
+      "code": "202110",
+      "effective": "2021-10-01",
+      "label": "2021年10月环境（2021.10 禁卡表）",
+      "banlist_file": "lflists/202110.conf",
+      "source_section": "2021.10",
+      "entries": 179,
+      "next": "202201"
+    },
+    {
+      "code": "202201",
+      "effective": "2022-01-01",
+      "label": "2022年1月环境（2022.01 禁卡表）",
+      "banlist_file": "lflists/202201.conf",
+      "source_section": "2022.1",
+      "entries": 181,
+      "next": "202204"
+    },
+    {
+      "code": "202204",
+      "effective": "2022-04-01",
+      "label": "2022年4月环境（2022.04 禁卡表）",
+      "banlist_file": "lflists/202204.conf",
+      "source_section": "2022.4",
+      "entries": 181,
+      "next": "202207"
+    },
+    {
+      "code": "202207",
+      "effective": "2022-07-01",
+      "label": "2022年7月环境（2022.07 禁卡表）",
+      "banlist_file": "lflists/202207.conf",
+      "source_section": "2022.7",
+      "entries": 173,
+      "next": "202210"
+    },
+    {
+      "code": "202210",
+      "effective": "2022-10-01",
+      "label": "2022年10月环境（2022.10 禁卡表）",
+      "banlist_file": "lflists/202210.conf",
+      "source_section": "2022.10",
+      "entries": 180,
+      "next": "202301"
+    },
+    {
+      "code": "202301",
+      "effective": "2023-01-01",
+      "label": "2023年1月环境（2023.01 禁卡表）",
+      "banlist_file": "lflists/202301.conf",
+      "source_section": "2023.1",
+      "entries": 185,
+      "next": "202304"
+    },
+    {
+      "code": "202304",
+      "effective": "2023-04-01",
+      "label": "2023年4月环境（2023.04 禁卡表）",
+      "banlist_file": "lflists/202304.conf",
+      "source_section": "2023.4",
+      "entries": 190,
+      "next": "202307"
+    },
+    {
+      "code": "202307",
+      "effective": "2023-07-01",
+      "label": "2023年7月环境（2023.07 禁卡表）",
+      "banlist_file": "lflists/202307.conf",
+      "source_section": "2023.7",
+      "entries": 188,
+      "next": "202310"
+    },
+    {
+      "code": "202310",
+      "effective": "2023-10-01",
+      "label": "2023年10月环境（2023.10 禁卡表）",
+      "banlist_file": "lflists/202310.conf",
+      "source_section": "2023.10",
+      "entries": 190,
+      "next": "202401"
+    },
+    {
+      "code": "202401",
+      "effective": "2024-01-01",
+      "label": "2024年1月环境（2024.01 禁卡表）",
+      "banlist_file": "lflists/202401.conf",
+      "source_section": "2024.1",
+      "entries": 190,
+      "next": "202404"
+    },
+    {
+      "code": "202404",
+      "effective": "2024-04-01",
+      "label": "2024年4月环境（2024.04 禁卡表）",
+      "banlist_file": "lflists/202404.conf",
+      "source_section": "2024.4",
+      "entries": 190,
+      "next": "202407"
+    },
+    {
+      "code": "202407",
+      "effective": "2024-07-01",
+      "label": "2024年7月环境（2024.07 禁卡表）",
+      "banlist_file": "lflists/202407.conf",
+      "source_section": "2024.7",
+      "entries": 191,
+      "next": "202410"
+    },
+    {
+      "code": "202410",
+      "effective": "2024-10-01",
+      "label": "2024年10月环境（2024.10 禁卡表）",
+      "banlist_file": "lflists/202410.conf",
+      "source_section": "2024.10",
+      "entries": 189,
+      "next": "202501"
+    },
+    {
+      "code": "202501",
+      "effective": "2025-01-01",
+      "label": "2025年1月环境（2025.01 禁卡表）",
+      "banlist_file": "lflists/202501.conf",
+      "source_section": "2025.1",
+      "entries": 187,
+      "next": "202504"
+    },
+    {
+      "code": "202504",
+      "effective": "2025-04-01",
+      "label": "2025年4月环境（2025.04 禁卡表）",
+      "banlist_file": "lflists/202504.conf",
+      "source_section": "2025.4",
+      "entries": 182,
+      "next": "202507"
+    },
+    {
+      "code": "202507",
+      "effective": "2025-07-01",
+      "label": "2025年7月环境（2025.07 禁卡表）",
+      "banlist_file": "lflists/202507.conf",
+      "source_section": "2025.7",
+      "entries": 178,
+      "next": "202510"
+    },
+    {
+      "code": "202510",
+      "effective": "2025-10-01",
+      "label": "2025年10月环境（2025.10 禁卡表）",
+      "banlist_file": "lflists/202510.conf",
+      "source_section": "2025.10",
+      "entries": 182,
+      "next": "202601"
+    },
+    {
+      "code": "202601",
+      "effective": "2026-01-01",
+      "label": "2026年1月环境（2026.01 禁卡表）",
+      "banlist_file": "lflists/202601.conf",
+      "source_section": "2026.1",
+      "entries": 186,
+      "next": "202604"
+    },
+    {
+      "code": "202604",
+      "effective": "2026-04-01",
+      "label": "2026年4月环境（2026.04 禁卡表）",
+      "banlist_file": "lflists/202604.conf",
+      "source_section": "2026.4",
+      "entries": 193,
+      "next": "202607"
+    },
+    {
+      "code": "202607",
+      "effective": "2026-07-01",
+      "label": "2026年7月环境（2026.07 禁卡表）",
+      "banlist_file": "lflists/202607.conf",
+      "source_section": "2026.7",
+      "entries": 197,
+      "next": "202610"
+    },
+    {
+      "code": "202610",
+      "effective": "2026-10-01",
+      "label": "2026年10月环境（2026.10 禁卡表）",
+      "banlist_file": "lflists/202610.conf",
+      "source_section": "2026.10",
+      "entries": 202,
+      "next": null
+    }
+  ]
+}

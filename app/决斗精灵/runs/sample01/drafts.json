@@ -1,0 +1,307 @@
+[
+  {
+    "pair": "发动效果[强欲而谦虚之壶] → 通常召唤[雷王]",
+    "count": 3,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[强欲而谦虚之壶] → 通常召唤[王虎]",
+    "count": 2,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[旋风] → 连锁发动[旋风]",
+    "count": 2,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[六武众的影武者] → 连锁发动[诸刃的活人剑术]",
+    "count": 2,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[神之警告] → 连锁发动[旋风]",
+    "count": 2,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[霞之谷的猎鹰] → 发动效果[强者的苦痛]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[次元幽闭] → 连锁发动[安全地带]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[安全地带] → 通常召唤[异次元的女战士]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[异次元的女战士] → 发动效果[强欲而谦虚之壶]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[神之警告] → 连锁发动[雷王]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[雷王] → 连锁发动[神之宣告]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[次元幽闭] → 通常召唤[霞之谷的猎鹰]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[霞之谷的猎鹰] → 连锁发动[盗贼的七道具]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[强欲而谦虚之壶] → 通常召唤[魔导战士 破坏者]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动[异次元的女战士] → 发动效果[黑洞]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[黑洞] → 通常召唤[霞之谷的猎鹰]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[心镇壶] → 连锁发动[旋风]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[魔导战士 破坏者] → 发动效果[强欲而谦虚之壶]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[强者的苦痛] → 通常召唤[王虎]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[王虎] → 发动效果[强欲而谦虚之壶]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[次元幽闭] → 通常召唤[雷王]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[死者苏生] → 通常召唤[异次元的女战士]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[异次元的女战士] → 连锁发动[安全地带]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[霞之谷的猎鹰] → 发动效果[虚无空间]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[禁忌的圣杯] → 连锁发动[禁忌的圣杯]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[真六武众-辉斩] → 连锁发动[月之书]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[月之书] → 发动效果[紫炎的狼烟]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[六武众的影武者] → 发动效果[紫炎的狼烟]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[六武众的团结] → 通常召唤[真六武众-阴鬼]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[真六武众-阴鬼] → 特殊召唤[六武众的师范]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "特殊召唤[六武众的师范] → 连锁发动[六武众的荒行]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[六武众的荒行] → 发动效果[六武众的团结]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[旋风] → 连锁发动[六武众的荒行]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[六武众的荒行] → 连锁发动[魔族之链]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[魔族之链] → 连锁发动[强制脱出装置]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[六武众的团结] → 通常召唤[真六武众-缘]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[真六武众-缘] → 发动效果[六武众的团结]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[六武众的团结] → 特殊召唤[真六武众-辉斩]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "特殊召唤[真六武众-辉斩] → 发动效果[增援]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[增援] → 特殊召唤[侵入魔鬼·蟑蠊]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[真六武众-阴鬼] → 连锁发动[神之警告]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[六武众的团结] → 发动效果[紫炎的狼烟]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[紫炎的狼烟] → 通常召唤[真六武众-阴鬼]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[真六武众-阴鬼] → 发动效果[六武众的团结]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[旋风] → 连锁发动[神之警告]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[神之警告] → 发动效果[紫炎的狼烟]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[真六武众-阴鬼] → 发动效果[死者苏生]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[死者苏生] → 特殊召唤[虚空海龙 利维艾尔]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[六武众-斩次] → 发动效果[六武众的团结]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[六武众的团结] → 发动效果[六武众的团结]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[月之书] → 连锁发动[神之宣告]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[冥府之使者 格斯] → 发动效果[飓风]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[真六武众-辉斩] → 发动效果[六武众的荒行]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动效果[六武众的荒行] → 特殊召唤[真六武众-辉斩]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "特殊召唤[真六武众-辉斩] → 特殊召唤[No.16 色之支配者]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[诸刃的活人剑术] → 特殊召唤[侵入魔鬼·蟑蠊]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "发动[电气半黄赤蜻] → 发动[电气半黄赤蜻]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[王虎] → 发动效果[强者的苦痛]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "通常召唤[魔导战士 破坏者] → 连锁发动[盗贼的七道具]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[盗贼的七道具] → 发动效果[魔导战士 破坏者]",
+    "count": 1,
+    "status": "unverified"
+  },
+  {
+    "pair": "连锁发动[神之警告] → 通常召唤[霞之谷的猎鹰]",
+    "count": 1,
+    "status": "unverified"
+  }
+]

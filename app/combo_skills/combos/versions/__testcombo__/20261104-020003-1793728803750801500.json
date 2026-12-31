@@ -1,0 +1,28 @@
+[
+ {
+  "name": "示例·六武众 狼烟起手 → 真紫炎",
+  "source": "我自己写的",
+  "when": {
+   "turn": "me",
+   "hand_any": [
+    54031490
+   ],
+   "my_max_monsters": 0
+  },
+  "steps": [
+   {
+    "act": "Activate",
+    "card": 54031490
+   },
+   {
+    "act": "Summon",
+    "card": 49721904
+   },
+   {
+    "act": "Synchro",
+    "card": 29981921,
+    "note": "辉斩召唤成功会特召影武者（2 星调整），留着凑 6 星同调"
+   }
+  ]
+ }
+]
